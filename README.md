@@ -12,10 +12,8 @@
 
 ---
 
-### About me
+***About me***
 
-I am mostly occupied with making small utilities, such as financial trackers, logging utilities, banking dashboards, because I was in need of using them, rather than listing them on a CV. Runner-up in Solvex Hackathon 2025. Working out what I want to specialize in, but for now backend and data are the top choices.
----
 
 ### 🛠 Skills
 
