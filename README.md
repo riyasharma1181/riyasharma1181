@@ -23,9 +23,9 @@
 
 ### A few milestones
 
-- 🎓 Deutsche Bank Scholar (2025–2028)
-- 🎓 Infosys STEM Stars Scholar
-- 🥈 Solvex Hackathon 2025 — Runner-Up
-- 🧑‍💼 Secretary, Funkaar Club · Member, IRIS Club — MIT-WPU
+- Deutsche Bank Scholar (2025–2028)
+- Infosys STEM Stars Scholar
+- II Solvex Hackathon 2025 — Runner-Up
+- Secretary, Funkaar Club · Member, IRIS Club — MIT-WPU
 
 ---
