@@ -4,8 +4,7 @@
 
 **AI/ML Engineering Student**
 
-[![Gmail](https://img.shields.io/badge/-riyanaresh7890@gmail.com-333333?style=flat&logo=gmail&logoColor=white)](mailto:riyanaresh7890@gmail.com)
-[![GitHub](https://img.shields.io/badge/-riyasharma1181-181717?style=flat&logo=github&logoColor=white)](https://github.com/riyasharma1181)
+[![Gmail](https://img.shields.io/badge/-Gmail-181717?style=flat&logo=gmail&logoColor=white)](mailto:riyanaresh7890@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/riya-sharma-663513330)
 
 </div>
