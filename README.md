@@ -11,7 +11,7 @@
 
 ---
 
-### 🛠 Skills
+### Skills
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=python,c,mysql,sqlite,mongodb,js,html,css,flask,react,nodejs,express,git,github,vscode,tailwind" />
@@ -21,7 +21,7 @@
 
 ---
 
-### 🏆 A few milestones
+### A few milestones
 
 - 🎓 Deutsche Bank Scholar (2025–2028)
 - 🎓 Infosys STEM Stars Scholar
