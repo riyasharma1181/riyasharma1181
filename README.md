@@ -30,9 +30,3 @@
 - 🧑‍💼 Secretary, Funkaar Club · Member, IRIS Club — MIT-WPU
 
 ---
-
-<div align="center">
-
-📫 **riyanaresh7890@gmail.com**  
-
-</div>
