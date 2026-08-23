@@ -12,9 +12,6 @@
 
 ---
 
-***About me***
-
-
 ### 🛠 Skills
 
 <div align="center">
